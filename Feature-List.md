@@ -23,5 +23,5 @@
 * Logged in users can update their comments.
 * Logged in users can delete their comments.
 
-## Additional Feature
+## Groups
 
