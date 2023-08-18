@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/auth/logout`
 
 ## Friending
-* A logged in user can view the friends they have/requested. 
+* A logged in user can view the friends they have and pending requests to accept/reject. 
   * `GET /api/users/friends`
 * A logged in user can add a friend.
   * `POST /api/friend/request/<int:targetId>`
