@@ -15,7 +15,7 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/friend/request/<int:targetId>`
 * A logged in user can accept a friend request.
   * `PUT /api/friend/accept/<int:targetId>`
-_* A logged in user can reject a friend request._
+* _A logged in user can reject a friend request._
   _* `DELETE /api/friend/reject/<int:targetId>`_
 * A logged in user can unfriend a friend.
   * `DELETE /api/friend/remove/<int:targetId>`
