@@ -1,3 +1,3 @@
 Database Schema
 
-![image](https://github.com/nicolyoshikawa/old-allocate/assets/112415366/ee4dff5d-17b1-4f1a-a523-6ac704f3a615)
+![image](https://github.com/nicolyoshikawa/allocate/assets/112415366/a408f677-8513-43bc-b112-8835173f4ba7)
