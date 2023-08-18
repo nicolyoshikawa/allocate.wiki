@@ -15,8 +15,8 @@ This web app uses the following API routes to dynamically update the page to cre
   * `POST /api/friend/request/<int:targetId>`
 * A logged in user can accept a friend request.
   * `PUT /api/friend/accept/<int:targetId>`
-* A logged in user can reject a friend request.
-  * `DELETE /api/friend/reject/<int:targetId>`
+_* A logged in user can reject a friend request._
+  _* `DELETE /api/friend/reject/<int:targetId>`_
 * A logged in user can unfriend a friend.
   * `DELETE /api/friend/remove/<int:targetId>`
 
@@ -45,3 +45,5 @@ This web app uses the following API routes to dynamically update the page to cre
   * `PUT /api/comments/<int:id>`
 * A logged in user can delete their comment for an expense.
   * `DELETE /api/comments/<int:id>`
+
+***
