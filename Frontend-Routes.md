@@ -2,9 +2,9 @@ Allocate has the following frontend routes:
 
 | Route                | Description                                                   |
 |----------------------|---------------------------------------------------------------|
-| /                    | Landing page allowing users to login or signup with a beer search and other features from Pour'd |
+| /                    | Landing page allowing users to login or signup |
 | /login               | Login with your own account or as demo user                   |
-| /signup              | Sign up for a Pour'd account                                  |
+| /signup              | Sign up for an Allocate account                                  |
 | /home                | Home page listing the latest reviews, user stats, and top drinks of Pour'd on the side |
 | /drinks              | All drinks page listing drinks and their details             |
 | /drinks/:id          | A specific drink and it's details             |
