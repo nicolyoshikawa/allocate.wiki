@@ -1,32 +1,27 @@
 | Component           | Description                                             |
 |---------------------|---------------------------------------------------------|
-| DeleteReview        | Component to delete a review                           |
-| DrinkFormPage       | Component for creating a new drink                     |
-| DrinksListPage      | Component listing all drinks                           |
-| DrinkDetail         | Component displaying details of a specific drink       |
-| DrinkTile           | Component representing a single drink in a list        |
-| EditProfile         | Component for editing user profile information (coming soon)|
-| EditReview          | Component for editing a review                         |
-| FriendsPage         | Component displaying pending friend requests and friends|
-| Home                | Component showing latest reviews, user stats, and top drinks |
-| Stats               | Component displaying user statistics                  |
-| TopDrinks           | Component displaying top drinks                       |
-| LandingPage         | Landing component with login/signup features and beer search|
-| SearchBar           | Component for searching drinks                         |
-| LoginFormPage       | Component for user login                               |
-| ManageDrinks        | Component for managing user-created drinks             |
-| DeleteDrink         | Component to delete a drink                            |
-| UpdateDrink         | Component for updating a drink                         |
-| ManageReviews       | Component for managing user reviews                   |
+| AddExpense       | Component to add an expense                           |
+| AllExpenses       | Component listing all expenses                     |
+| Balance      | Component displaying the balance                         |
+| BalanceFunc         | Function to calculate the balance       |
+| CreateExpenseModal           | Modal component to display add an expense button and settle up button        |
+| DeleteExpense         | Component to delete an expense |
+| DeleteFriend          | Component to delete a friend                        |
+| Expense         | Component displaying the details of a specific expense and to edit/delete the expense|
+| ExpenseBalance      | Component displaying the balance for an individual expense |
+| ExpensesTile            | Component displaying the details of a specific expense            |
+| FriendDetail   | Component displaying the friend status and expenses between the friend     |
+| FriendsList         | Component displaying a list of friends requested, pending, and accepted|
+| HomePage           | Component to display all expenses                       |
+| InviteFriend       | Component to add a friend                           |
+| LandingPage        | Landing component with login/signup features          |
+| LoginFormModal         | Component to log a user in                           |
+| ManageExpenses         | Component to display edit and delete expense buttons              |
+| ManageFriend       | Component to display accept, remove request, unfriend buttons          |
 | Navigation          | Navigation component for site navigation               |
 | ProfileButton       | Component for user profile button in navigation        |
 | OpenModalButton     | Component to open a modal                              |
 | PageNotFound        | Component displayed when a page is not found           |
-| ProfilePage         | User profile component with recent reviews and top drinks |
-| Review              | Component representing a single review in a list       |
-| ReviewFormPage      | Component for creating/editing a review                |
-| ReviewModal         | Modal component for displaying a review in detail     |
-| ReviewsForDrink     | Component displaying reviews for a specific drink     |
-| ReviewTile          | Component representing a single review in a list       |
-| SignupFormPage      | Component for user signup                              |
-| TopDrinks (25 drinks)| Component displaying a list of top 25 drinks         |
+| SettleUp         | Component to settle a balance between a friend |
+| SignupFormModal         | Component for user signup                          |
+| UpdateExpense      | Component for editing an expense              |
