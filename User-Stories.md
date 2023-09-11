@@ -68,7 +68,10 @@ Allocate has the following user stories:
 
 ### Create an Expense
 * As a logged in user, I want to be able to add an expense.
-  * When I'm on the `/expenses/new` page:
+  * When I'm on the `/home` page:
+    * I can fill out the new expense form and add a new expense.
+      * So that I can split the expense with a friend.
+  * When I'm on the `/friends/:id` page:
     * I can fill out the new expense form and add a new expense.
       * So that I can split the expense with a friend.
   * When I enter invalid data on the new expense form:
