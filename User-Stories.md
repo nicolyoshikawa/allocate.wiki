@@ -37,8 +37,8 @@ Allocate has the following user stories:
 
 ### Add Friends
 * As a logged in user, I want to be able to add a friend.
-  * When I'm on the `/friends` or `/friends/:id` page:
-    * I can add a friend.
+  * When I'm on the `/home' page:
+    * I can add a friend by entering their email address into the form.
       * So that I can split expenses with friends.
 
 ### Viewing Friends
@@ -59,8 +59,10 @@ Allocate has the following user stories:
 ### Deleting Friends
 * As a logged in user, I want to be able to delete a friend.
   * When I'm on the `/friends/:id` page:
-    * I can click "Remove" to permanently delete a friend.
+    * I can click "Unfriend" to permanently delete a friend.
       * So that when I no longer want to see the balances/expenses between a friend and I, I can easily remove it.
+    * I can click "Remove Request" to permanently remove a sent friend request.
+      * So that when I no longer want to request to be friends, I can easily remove the request.
 
 ## Expenses
 
