@@ -37,7 +37,7 @@ Allocate has the following user stories:
 
 ### Add Friends
 * As a logged in user, I want to be able to add a friend.
-  * When I'm on the `/home' page:
+  * When I'm on the `/home` page:
     * I can add a friend by entering their email address into the form.
       * So that I can split expenses with friends.
 
