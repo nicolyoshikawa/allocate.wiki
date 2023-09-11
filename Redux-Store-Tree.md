@@ -6,29 +6,21 @@ Pour'd uses the following Redux Store:
 - remove user
   - Removes the logged in user
 
-## drinks
-- load drinks
-  - Gets a list of all drinks
-- load drink by id
-  - Gets a list of drinks by id
-- create a drink
-  - Adds a new drink to the list of drinks
-- edit a drink
-  - Update a drink that the current user owns
-- delete a drink
-  - Delete a drink that the current user owns
+## expenses
+- reset expenses
+  - Resets expense store
+- load expenses
+  - Gets a list of all expenses
+- load expenses by id
+  - Gets a list of expenses by id
+- create an expense
+  - Adds a new expense to the list of expenses
+- update an expense
+  - Update an expense that the current user owns
+- delete an expense
+  - Delete an expense that the current user owns
 
-## currUser
-- drinks
-  - Gets a list of drinks owned by the current user
-- reviews
-  - Gets a list of reviews made by the current user
-- friends
-  - Gets a list of friends of the current user
-- pendings
-  - Gets a list of pending friend requests for the current user
-
-## reviews
+## friends
 - load reviews
   - Gets a list of all reviews
 - load review by id
