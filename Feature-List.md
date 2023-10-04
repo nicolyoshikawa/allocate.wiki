@@ -24,4 +24,5 @@
 * Logged in users can delete their comments.
 
 ## Groups
-* Feature soon to come
+* Logged in users can view all groups they are part of.
+* Logged in users can create a new group.
