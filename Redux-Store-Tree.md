@@ -1,4 +1,4 @@
-Pour'd uses the following Redux Store:
+Allocate uses the following Redux Store:
 
 ## session
 - set user
@@ -23,3 +23,23 @@ Pour'd uses the following Redux Store:
 ## friends
 - user friends
   - Gets a list of friends of the current user
+
+## comments
+- load comments
+  - Gets a list of all comments for an expense
+- load comment by id
+  - Gets a comment by id
+- create a comment
+  - Adds a comment to an expense
+- update a comment
+  - Update a comment that the current user owns
+- delete a comment
+  - Delete a comment that the current user owns
+
+## groups
+- reset groups
+  - Resets groups store
+- load groups
+  - Gets a list of all groups
+- create a group
+  - Adds a new group 
